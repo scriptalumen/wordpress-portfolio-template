@@ -2,7 +2,7 @@
 
 A complete, ready-to-use WordPress portfolio site built entirely with **free tools**. No paid themes, no Elementor Pro, no hidden costs. Download the package, run the installer, create your own admin account, and your site is live — fully designed, populated with sample content, and ready to personalize.
 
-![Portfolio Preview](link-to-a-screenshot-if-you-have-one.png)
+![Portfolio Preview](https://github.com/scriptalumen/wordpress-portfolio-template/blob/main/Portfolio-.png)
 
 ---
 
